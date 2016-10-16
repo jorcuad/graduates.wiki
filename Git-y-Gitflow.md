@@ -1,5 +1,15 @@
 #Uso básico de Git
-En este resumen asumo que se esta usando un terminal linux. Si creéis que algo no esta bien explicado o que falta algo, podéis comentármelo y editaré la explicación.
+En este resumen detallo los comandos que suelo usar en mi día a día por lo que puede que falten comandos que para otros contextos diferentes al mío sean necesarios. También, asumo que se esta usando un terminal linux. Si creéis que algo no esta bien explicado o que falta algo editaré la explicación.
+
+##Índice
+1.[Vocabulario](##vocabulario)
+2.[Crear un repositorio](##crear-un-repositorio)
+3.[Eliminar cambios realizados](##eliminar-cambios-realizados)
+4.[Resolución de conflictos](##resolución-de-conflictos)
+5.[Ciclo de vida de las ramas](##ciclo-de-vida-de-las-ramas)
+6.[Moverse entre commits](##moverse-entre-commits)
+7.[Otros comandos](##otros-comandos)
+8.[Metodología Gitflow](#metodología-gitflow)
 
 ##Vocabulario
 * Commit - Un *commit* es una versión del código. Se compone de un conjunto de cambios realizados sobre el commit anterior.
