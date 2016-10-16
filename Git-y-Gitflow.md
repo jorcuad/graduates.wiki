@@ -13,7 +13,7 @@ En este resumen asumo que se esta usando un terminal linux. Si creéis que algo 
 ##Crear un repositorio
 ###Crear un repositorio local
 ```
-$  git init - Inicializamos un repositorio vacío en el directorio actual.
+$ git init - Inicializamos un repositorio vacío en el directorio actual.
 $ git status - Nos permite ver los cambios en el repositorio que no han sido commiteados.
 $ git add <archivo> - Marca los archivos con cambios que queramos como listos para *commitear*.
 $ git commit -m"mensaje descriptivo de los cambios" - Hace commit de los archivos previamente añadidos.
@@ -22,7 +22,7 @@ $ git push origin <nombre rama> - Envia los cambios del código a un repositorio
 
 Si estamos usando un repositorio remoto de código puede darse que haya varias personas colaborando a la vez. En este caso para descargar del repositorio remoto los cambios que otros hayan realizado podemos ejecutar:
 ```
-$  git pull origin <nombre rama>
+$ git pull origin <nombre rama>
 ```
 
 Esto puede dar lugar a conflictos entre nuestra versión local y la versión del repositorio remoto. Un conflicto es cuando dos personas editan una misma línea de código y git no sabe que cambio debe conservar o si debe conservar ambos. En ese caso se deben solucionar manualmente los conflictos y commitear la versión con los conflictos resueltos.
@@ -60,19 +60,28 @@ $ git reset  --soft <identificador del commit al que queremos volver>
 ##Resolución de conflictos
 Muchas veces la resolución de conflictos es automática. Pero esto no es siempre así. En caso de que haya que solucionar un conflicto entre versiones git añadirá secuencialmente los dos fragmentos de código en conflicto delimitados por unas líneas especiales con los identificadores de cada versión. Para solucionar el conflicto habrá que modificar los fragmentos de código eliminando uno de ellos, manteniendo los dos o haciendo los cambios necesarios pero siempre hay que eliminar esas líneas especiales añadidas por git. Una vez hecho esto se hace un nuevo commit con los conflictos solucionados y se sube al repositorio remoto (En caso de querer compartirlo).
 
-##Crear un rama
+##Ciclo de vida de las ramas
+###Crear un rama
 ```
-$  git checkout -b <nombre de la rama>
+$ git checkout -b <nombre de la rama>
 ```
 
-##Eliminar una rama
+###Eliminar una rama
 ```
-$  git branch -d <nombre de la rama>
+$ git branch -d <nombre de la rama>
 ```
+
+###Fusionar dos ramas (Mergear)
+Suponiendo que tenemos dos ramas. Una rama A y una rama B. Queremos introducir los cambios de la rama B en la rama A. Esto modificará la rama A y dejará intacta la rama B.
+```
+$ git checkout A - nos movemos a la rama A
+$ git merge B - Introducimos los cambios de la rama B en la rama A
+```
+Por desgracia esto no es tan bonito como ejecutar dos comandos. Normalmente si se ha estado editando sobre el mismo código en ambas ramas se generarán conflictos que habrá que resolver.
 
 ##Moverse entre commits
 ```
-$  git log - muestra todos los commits realizados a lo largo del tiempo.
+$ git log - muestra todos los commits realizados a lo largo del tiempo.
 $ git reflog - muestra todos los cambios realizados, cambios de rama, etc..
 ```
 
@@ -82,7 +91,7 @@ $ git checkout <id del commit>
 ```
 
 ##Otros comandos
-Git ofrece gran variedad de comandos. Muchos de ellos solucionan problemas concretos que de otra forma es muy complicado. Aquí sólo se han descrito los más básicos pero en la documentación de git pueden encontrarse otros que pueden ayudar en momentos determinados.
+Git ofrece gran variedad de comandos. Muchos de ellos solucionan problemas concretos que de otra forma es muy complicado. Aquí sólo se han descrito los más básicos pero en la documentación de git pueden encontrarse otros que pueden ayudar en momentos determinados. Aquí podéis encontrar [más información](https://git-scm.com/)
 
 #Metodología Gitflow
 Cuando se realiza un proyecto entre varias personas es inevitable que surjan conflictos entre versiones. Para hacer el proceso de mergear ramas más sencillo y reducir las etapas en las que aparecen conflictos al mínimo se usa Gitflow. Esta no es más que una serie de buenas prácticas para facilitar la vida a los desarrolladores que estén participando en el proyecto.
