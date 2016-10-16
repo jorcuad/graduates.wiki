@@ -8,7 +8,7 @@ En este resumen detallo los comandos que suelo usar en mi día a día por lo que
 4. [Resolución de conflictos](##resolución-de-conflictos)
 5. [Ciclo de vida de las ramas](##ciclo-de-vida-de-las-ramas)
 6. [Moverse entre commits](##moverse-entre-commits)
-7. [Otros comandos](##otros-comandos)
+7. [Otros comandos](#otros-comandos)
 8. [Metodología Gitflow](#metodología-gitflow)
 
 ##Vocabulario
