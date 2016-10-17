@@ -51,7 +51,7 @@ $ git remote add <link del repositorio remoto>
 ```
 Puede linkearse el repositorio local con más de un remoto pero luego a la hora de hacer *push* habrá que diferenciar entre a que remoto queremos enviarlo. Esto es común para usar tecnologías como Heroku.
 
-##Elimnar cambios realizados
+##Eliminar cambios realizados
 ###Cambios no commiteados
 A veces, realizamos muchos cambios que deseamos deshacer, ya sea porque eran pruebas que no han salido bien o por cualquier otro motivo. En ese caso, si aun no hemos hecho commit, en vez de andar buscando los cambios sin tener certeza de que estamos haciendolo bien o no podemos usar:
 ```
