@@ -56,3 +56,12 @@ Los datos deben enviarse en un JSON con el siguiente formato: _(El tipo de las v
 ### PUT
 * /user/id - Actualiza el cliente con el id indicado.
 
+## Usuario
+### GET
+* /getName/id - Devuelve el nombre del cliente con el id indicado.
+```
+
+{
+  "username": <CharField(max_length=200)>
+}
+```
