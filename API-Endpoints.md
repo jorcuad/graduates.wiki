@@ -51,8 +51,8 @@ Los datos deben enviarse en un JSON con el siguiente formato: _(El tipo de las v
 ``` 
 
 ### DELETE
-* /user/id - Elimina la oferta con el id indicado.
+* /user/id - Elimina el cliente con el id indicado.
 
 ### PUT
-* /user/id - Actualiza la oferta con el id indicado.
+* /user/id - Actualiza el cliente con el id indicado.
 
