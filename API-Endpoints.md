@@ -46,7 +46,7 @@ Los datos deben enviarse en un JSON con el siguiente formato: _(El tipo de las v
 {
   "id": <PrimaryKey>,
   "email": <EmailField(max_length=70)>,
-  "offerer_name": <ForeignKey(User)>
+  "offerer_name": <ForeignKey(User.id)>
 }
 ``` 
 
