@@ -6,9 +6,13 @@ _Última actualización 18-10-2016._
 ### GET
 * /offers - Devuelve todas las ofertas.
 * /offers/id - Devuelve la oferta con el id indicado.
+* /categories - Devuelve todas las categorías.
+* /categories/id - Devuelve la categoría con el id indicado.
 
 ### POST
 * /offers - Crea una oferta
+* /categories - Crea una categoria
+
 
 Los datos deben enviarse en un JSON con el siguiente formato: _(El tipo de las variables sigue el formato de Django)_
 
@@ -27,9 +31,11 @@ Los datos deben enviarse en un JSON con el siguiente formato: _(El tipo de las v
 
 ### DELETE
 * /offers/id - Elimina la oferta con el id indicado.
+* /categories/id - Elimina una categoria
 
 ### PUT
 * /offers/id - Actualiza la oferta con el id indicado.
+* /categories/id - Actualiza una categoria
 
 
 
