@@ -1,7 +1,6 @@
 #EndPoints de la API
 En esta página se describen los EndPoints disponibles en la API junto con los datos necesarios para su uso.
 
-_Última actualización 18-10-2016._
 ## Oferta
 ### GET
 * /offers - Devuelve todas las ofertas.
@@ -16,6 +15,7 @@ _Última actualización 18-10-2016._
 
 Los datos deben enviarse en un JSON con el siguiente formato: _(El tipo de las variables sigue el formato de Django)_
 
+# Oferta
 ```
 {
   "id": <PrimaryKey>,
@@ -27,7 +27,15 @@ Los datos deben enviarse en un JSON con el siguiente formato: _(El tipo de las v
   "place": <CharField(max_length=100)>,
   "client_key": <ForeignKey, Client.id>
 }
+
 ``` 
+# Categoría
+```
+  {
+    "id": 1,
+    "category_name": <CharField(max_length=200)>
+  }
+```
 
 ### DELETE
 * /offers/id - Elimina la oferta con el id indicado.
