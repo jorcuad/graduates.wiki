@@ -3,15 +3,34 @@ En esta página se describen los EndPoints disponibles en la API junto con los d
 
 ## Oferta
 ### GET
-* /offers - Devuelve todas las ofertas.
-* /offers/id - Devuelve la oferta con el id indicado.
+* /offers_list - Devuelve todas las ofertas con su usuario en json.
+* /offers_list/id - Devuelve la oferta con el id indicado con usuario en json.
 * /categories - Devuelve todas las categorías.
 * /categories/id - Devuelve la categoría con el id indicado.
+* /favs_user/id - Devuelve el usuario con el id indicado con sus favoritos.
+* /favs_edit/id_user/id_oferta - Añade la oferta favorita al usuario indicado
 
 ### POST
-* /offers - Crea una oferta
+* /offers_edit - Crea una oferta
 * /categories - Crea una categoria
-
+    
+{
+        "id": 1,
+        "offer_name": "sin título",
+        "description": "sin descricción",
+        "pub_date": "2016-10-26T08:43:48.017217Z",
+        "activity_date": "2016-10-26T08:43:38Z",
+        "categories": "otros",
+        "place": "sin lugar",
+        "modified_date": "2016-10-26T08:43:48.017317Z",
+        "active": true,
+        "private": false,
+        "user": 1,
+        "favorites": [
+            1,
+            2
+        ]
+    }
 
 Los datos deben enviarse en un JSON con el siguiente formato: _(El tipo de las variables sigue el formato de Django)_
 
@@ -38,11 +57,12 @@ Los datos deben enviarse en un JSON con el siguiente formato: _(El tipo de las v
 ```
 
 ### DELETE
-* /offers/id - Elimina la oferta con el id indicado.
+* /offers_edit/id - Elimina la oferta con el id indicado.
 * /categories/id - Elimina una categoria
+* /favs_edit/id_user/id_oferta - Elimina la oferta favorita del usuario indicado
 
 ### PUT
-* /offers/id - Actualiza la oferta con el id indicado.
+* /offers_edit/id - Actualiza la oferta con el id indicado.
 * /categories/id - Actualiza una categoria
 
 
